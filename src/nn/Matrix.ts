@@ -31,7 +31,7 @@ export function calculateWeights(
 }
 
 export function substractMatrixes(a: Matrix, b: Matrix) {
-  const c: Matrix = randomMatrix(a.shape);
+  const c: Matrix = randomMatrix([...a.shape.values()]);
 
   for (let i = 0; i < b.data.length; i++) {
     c.data[i] = a.data[i] - b.data[i];
